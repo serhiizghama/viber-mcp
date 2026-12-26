@@ -15,6 +15,7 @@
   <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/license-MIT-blue" alt="License" /></a>
   <a href="https://nodejs.org/"><img src="https://img.shields.io/badge/node-%3E%3D20-brightgreen" alt="Node.js >= 20" /></a>
   <a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-strict-blue" alt="TypeScript strict" /></a>
+  <a href="https://www.tensorblock.co/mcp/servers/github-serhiizghama-viber-mcp-11451afa"><img src="https://mcp-index.tensorblock.co/v1/servers/github-serhiizghama-viber-mcp-11451afa/badge.svg" alt="Indexed on TensorBlock MCP Index" /></a>
 </p>
 
 ---
